@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learnify | Online Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#home">Learnify<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="login" href="#contact">Log In</a>
+        <a class="button button-small" href="#contact">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">LEARN SOMETHING NEW EVERY DAY</p>
+        <h1>Unlock Your Potential with <span>Online Learning</span></h1>
+        <p class="hero-text">Join thousands of learners and access expert-led courses. Learn anytime, anywhere, and take the next step toward your goals.</p>
+        <form class="search-form" action="#courses">
+          <label class="visually-hidden" for="course-search">What do you want to learn?</label>
+          <input id="course-search" type="search" placeholder="What do you want to learn?">
+          <button class="button" type="submit">Find Courses</button>
+        </form>
+        <div class="hero-note">⭐ 4.8/5 from 12,000+ learners</div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Student learning online with a laptop">
+        <div class="visual-card">
+          <div class="visual-icon">🎓</div>
+          <h3>Keep Growing</h3>
+          <p>Build skills for your future</p>
+          <div class="progress"><span></span></div>
+          <small>Course progress&nbsp; 75%</small>
+        </div>
+        <div class="floating-badge">✨ Learn at your pace</div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <p class="eyebrow">EXPLORE YOUR INTERESTS</p>
+        <h2>Popular Categories</h2>
+        <p>Choose a topic and start learning today.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#courses"><span>💻</span><strong>Development</strong></a>
+        <a class="category-card" href="#courses"><span>🎨</span><strong>Design</strong></a>
+        <a class="category-card" href="#courses"><span>📊</span><strong>Business</strong></a>
+        <a class="category-card" href="#courses"><span>🗣️</span><strong>Languages</strong></a>
+        <a class="category-card" href="#courses"><span>📚</span><strong>Academics</strong></a>
+        <a class="category-card" href="#courses"><span>🎵</span><strong>Music</strong></a>
+      </div>
+    </section>
+
+    <section class="section courses-section" id="courses">
+      <div class="section-heading section-heading-row">
+        <div>
+          <p class="eyebrow">LEARN FROM THE BEST</p>
+          <h2>Featured Courses</h2>
+        </div>
+        <a class="text-link" href="#contact">View all courses →</a>
+      </div>
+      <div class="course-grid">
+        <article class="course-card">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80" alt="Laptop and technology workspace">
+          <div class="course-body">
+            <span class="course-tag">Development</span>
+            <h3>Modern Web Development Bootcamp</h3>
+            <p>Learn HTML, CSS and the foundations of building websites.</p>
+            <div class="course-meta"><span>⭐ 4.9</span><span>12 lessons</span></div>
+            <div class="course-bottom"><strong>₹799</strong><a href="#contact">Enroll →</a></div>
+          </div>
+        </article>
+        <article class="course-card">
+          <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=900&q=80" alt="Creative design tools and notebook">
+          <div class="course-body">
+            <span class="course-tag">Design</span>
+            <h3>Graphic Design Masterclass</h3>
+            <p>Explore color, layout and creative design principles.</p>
+            <div class="course-meta"><span>⭐ 4.8</span><span>18 lessons</span></div>
+            <div class="course-bottom"><strong>₹999</strong><a href="#contact">Enroll →</a></div>
+          </div>
+        </article>
+        <article class="course-card">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80" alt="Code displayed on a computer screen">
+          <div class="course-body">
+            <span class="course-tag">Programming</span>
+            <h3>Python for Beginners</h3>
+            <p>Start coding with Python through simple examples.</p>
+            <div class="course-meta"><span>⭐ 4.9</span><span>15 lessons</span></div>
+            <div class="course-bottom"><strong>₹699</strong><a href="#contact">Enroll →</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="section-heading">
+        <p class="eyebrow">STUDENT STORIES</p>
+        <h2>What Our Learners Say</h2>
+      </div>
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>“The courses are easy to follow and helped me build confidence in web development.”</p>
+          <div class="review-person"><span class="avatar">S</span><div><strong>Sarah M.</strong><small>Web Development Student</small></div></div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>“I can learn at my own pace. The lessons are clear, practical and engaging.”</p>
+          <div class="review-person"><span class="avatar avatar-purple">J</span><div><strong>James T.</strong><small>Design Student</small></div></div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>“A great platform to learn useful skills and explore new career opportunities.”</p>
+          <div class="review-person"><span class="avatar avatar-green">P</span><div><strong>Priya S.</strong><small>Programming Student</small></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing">
+      <div class="section-heading">
+        <p class="eyebrow">SIMPLE PLANS</p>
+        <h2>Choose Your Learning Plan</h2>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card">
+          <h3>Basic</h3><p class="price">Free <span>/ forever</span></p>
+          <p>Start exploring learning resources.</p>
+          <ul><li>✓ Selected free courses</li><li>✓ Learning community</li><li>✓ Basic progress tracking</li></ul>
+          <a class="button button-outline" href="#contact">Get Started</a>
+        </article>
+        <article class="price-card featured-price">
+          <span class="popular-label">POPULAR</span>
+          <h3>Pro</h3><p class="price">₹499 <span>/ month</span></p>
+          <p>Make progress with unlimited learning.</p>
+          <ul><li>✓ All courses included</li><li>✓ Completion certificates</li><li>✓ Personal learning plans</li></ul>
+          <a class="button" href="#contact">Choose Pro</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow">LET'S GET STARTED</p>
+        <h2>Ready to begin your learning journey?</h2>
+        <p>Send us a message and our team will help you find the right course.</p>
+      </div>
+      <form class="contact-form" action="mailto:hello@learnify.example" method="post" enctype="text/plain">
+        <label for="name">Full Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" placeholder="Enter your email" required>
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+        <button class="button" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div><a class="brand footer-brand" href="#home">Learnify<span>.</span></a><p>Learning that moves you forward.</p></div>
+      <div class="footer-links"><a href="#courses">Courses</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div>
+    </div>
+    <p class="copyright">© 2026 Learnify. Created for Web Dev I Lab Assignment 5.</p>
+  </footer>
+</body>
+</html>
